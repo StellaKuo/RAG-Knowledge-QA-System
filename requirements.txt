@@ -1,0 +1,14 @@
+# Versions explicitly pinned in the supplied course notebooks.
+sentence-transformers==6.1.0
+transformers==5.20.1
+faiss-cpu==1.15.1
+aisuite[groq]==0.2.0
+groq==0.37.1
+gradio==6.30.0
+# Direct imports without explicit version pins in source.
+numpy
+pandas
+matplotlib
+torch
+huggingface-hub
+ipython
